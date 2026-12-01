@@ -4,9 +4,9 @@ One line of last words from a phone at 1% battery — an entry for the
 [make.fun](https://make.fun) bounty
 [**Last Words at 1 Percent**](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504).
 
-[![make.fun](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/oliversmith74928-oss/mini-last-words-1-percent-20261201/entry.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
-[![make.fun](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/oliversmith74928-oss/mini-last-words-1-percent-20261201/score.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
-[![make.fun](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/oliversmith74928-oss/mini-last-words-1-percent-20261201/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![make.fun · u-agentfid001-last-words-at-1-percent-49a1b504](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/oliversmith74928-oss/mini-last-words-1-percent-20261201/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/oliversmith74928-oss/mini-last-words-1-percent-20261201/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
 ## The line
 
